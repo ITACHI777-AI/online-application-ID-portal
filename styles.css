@@ -1,0 +1,58 @@
+body {
+  background-color: #f8f8f8;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.header {
+  background-color: #c0392b;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.box, .details {
+  background: white;
+  padding: 25px;
+  margin: auto;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, select {
+  width: 80%;
+  padding: 8px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a93226;
+}
+
+.photo {
+  width: 120px;
+  border-radius: 10px;
+}
+
+.receipt {
+  background: white;
+  width: 400px;
+  padding: 20px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
